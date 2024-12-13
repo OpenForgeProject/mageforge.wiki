@@ -1,4 +1,4 @@
-# Installation to test in projects
+## Installation to test in projects
 
 ```
 # add repository
